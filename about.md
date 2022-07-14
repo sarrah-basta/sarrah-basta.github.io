@@ -51,14 +51,13 @@ She/Her
 
             <!-- <div id="hide_email"> -->
             Email: sarrahbastaw@gmail.com
-            Phone: 608-262-4633
             </div>
         </div>
 
         <div class="span2">
         <a href="pics/sab.jpg">
             <img src="/pics/sab.jpg"
-                  title="Sarrah Bastawala" alt="sarrah Bastawala"/></a>
+                  title="Sarrah Bastawala" alt="Sarrah Bastawala"/></a>
         </div>
     </div>
 </div>
