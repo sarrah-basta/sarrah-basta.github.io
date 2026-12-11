@@ -1,0 +1,7 @@
+# Private planning notes and resumes — never commit or publish
+Resume & Content/
+
+# Jekyll build caches
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
