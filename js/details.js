@@ -157,6 +157,7 @@ window.PORTFOLIO_DETAILS = {
     ],
     tags: ['GSoC Mentorship', 'Multi-Agent RL', 'SARSA', 'Gini Fairness', 'Active Inference', 'Open-Source Governance'],
     links: [
+      { label: 'Google Open Source Blog (GSoC India ’26)', href: 'https://opensource.googleblog.com/2026/09/reconnecting-with-the-heart-of-open-source-highlights-from-our-2026-gsoc-india-tour.html' },
       { label: 'Munich Summit Recap Video', href: 'https://www.youtube.com/watch?v=Yhpcb_1ALGs' },
       { label: 'OREL Members & Alumni', href: 'https://orthogonal-research.weebly.com/current-members-and-alumni.html' },
       { label: 'Data Reuse Presentation Footprint', href: 'https://data-reuse.weebly.com/' }
@@ -226,29 +227,28 @@ window.PORTFOLIO_DETAILS = {
   'oracle-ofss': {
     badge: 'Enterprise SaaS & Applied AI',
     dates: 'July 2024 – Present · Mumbai, India',
-    title: 'Oracle Financial Services Software (OFSS) — Application Software Engineer',
+    title: 'Oracle Financial Services Software Limited — Application Software Engineer 1',
     meta: [
       { label: 'Team', value: 'Enterprise Banking Pricing & Decision Engine' },
-      { label: 'Scope', value: 'Java Services · Distributed Caching · DB Migrations · Applied AI' },
+      { label: 'Scope', value: 'Java Services · Database Migrations · Distributed Caching · Frontend · Applied AI' },
       { label: 'Recognition', value: '1st Place AI Productivity Hackathon (2025) · Top 15 Agentic AI Hackathon (2026)' }
     ],
     metrics: [
-      { value: '400+', label: 'Production Systems' },
-      { value: '−90%', label: 'Client Onboarding Entry Time' },
-      { value: '−75%', label: 'Complex Rule Execution Time' },
-      { value: '80+', label: 'Modernized RBAC APIs' }
+      { value: 'Full SDLC', label: 'Scoping to Release Cycles' },
+      { value: 'Auditable AI', label: 'Human-in-the-Loop Workflows' },
+      { value: '1st Place', label: 'Oracle AI Productivity Hackathon' }
     ],
     paragraphs: [
-      'As part of the pricing and decision engineering team at Oracle Financial Services Software, I architect and scale the central engine powering eligibility, interest, and fee calculations across dozens of enterprise banking products and 400+ production systems.',
-      'Operating within the rules module where calculations span multiple interconnected microservices, I designed a runtime input-resolution pipeline equipped with dependency tracking and audit logs so teams can trace every transformation end-to-end. I also built an extensible bulk data transfer framework, redesigned multi-currency charge models for runtime conversion, and modernized 80+ core platform APIs with RBAC and approval workflows at 100% backward compatibility.',
-      'In parallel, I lead AI-first developer tooling and applied AI workflows with auditable approvals: slashing client onboarding data entry by 90% via AI template auto-suggestion, accelerating rule authoring/execution by 75% with an AI document-to-workflow ingestion pipeline, integrating Oracle 23ai Vector Database for automated sentiment analysis on 100+ weekly collection calls, and creating 10+ reusable AI skills adopted across 20+ features.'
+      'I work on enterprise banking pricing software that immerses me in financial data governance and platform engineering at scale. As part of the pricing and decision team, I help build and scale the central engine powering eligibility, interest, and fee calculations across dozens of enterprise banking products.',
+      'Across Java services, database migrations, distributed caching, and frontend interfaces, I take part in the complete product lifecycle — from requirement scoping with business stakeholders to supporting integration and release cycles. Operating within the rules module where calculations depend on multiple interconnected services, I designed and implemented a runtime input-resolution pipeline equipped with dependency tracking and audit logs, enabling teams to trace all transformations end-to-end.',
+      'To aid developers on my team, I also build developer utilities and applied AI workflows with auditable approvals that keep domain experts in control — including exploring Cline Memory Bank–inspired shared knowledge graphs across microservices and building MCP-based developer tooling.'
     ],
     highlights: [
-      '1st Place, Oracle Productivity with AI Hackathon (Aug 2025): generated MCP servers from OpenAPI specs, cutting REST integration time by 80%.',
-      'Top 15 Finalist, Oracle Agentic AI Hackathon (Mar 2026): AI-assisted rule agent converting business documents into API-executable pricing workflows.',
-      'Explored Cline Memory Bank–inspired microservice knowledge graphs to keep AI coding agents grounded across evolving multi-repo schemas.'
+      'Designed a runtime input-resolution pipeline with dependency tracking and end-to-end audit logs across interconnected services.',
+      'Built developer utilities and applied AI workflows with auditable approvals keeping domain experts in control.',
+      '1st Place, Oracle Productivity with AI Hackathon (Aug 2025): OpenAPI-to-MCP server generator; Top 15 Finalist, Oracle Agentic AI Hackathon (Mar 2026).'
     ],
-    tags: ['Java', 'Spring Boot', 'Oracle 23ai Vector DB', 'MCP', 'RBAC', 'Distributed Systems', 'Agentic Workflows'],
+    tags: ['Java', 'Spring Boot', 'Distributed Caching', 'Financial Data Governance', 'MCP', 'Auditable AI Workflows'],
     links: [
       { label: 'LinkedIn Profile', href: 'https://www.linkedin.com/in/sarrah-bastawala' },
       { label: 'View Resume (PDF)', href: 'assets/Sarrah_Resume_2026.pdf' }
@@ -312,3 +312,4 @@ window.PORTFOLIO_DETAILS = {
     ]
   }
 };
+

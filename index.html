@@ -6,7 +6,8 @@
   <title>Sarrah Bastawala — Research, Open Source &amp; Systems</title>
   <meta name="description" content="Personal portfolio and research website of Sarrah Bastawala — Application Software Engineer at Oracle, Researcher &amp; GSoC Mentor at Orthogonal Lab (INCF), first-author at NeurIPS 2026 SocialAgent Workshop.">
   <meta name="author" content="Sarrah Bastawala">
-  <link rel="icon" href="me.ico">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="alternate icon" href="me.ico">
 
   <!-- Google Fonts: Newsreader (serif), Inter (sans), JetBrains Mono (mono) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -91,7 +92,7 @@
             Open Source<sup class="tab-count">4</sup>
           </button>
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="experience">
-            Experience<sup class="tab-count">3</sup>
+            Experience<sup class="tab-count">4</sup>
           </button>
           <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="talks">
             Talks &amp; Writing<sup class="tab-count">7</sup>
@@ -331,15 +332,12 @@
             </div>
             <div>
               <div class="exp-role-row">
-                <h3 class="exp-org">Oracle Financial Services Software (OFSS)</h3>
-                <span class="exp-title">Application Software Engineer</span>
+                <h3 class="exp-org">Oracle Financial Services Software Limited</h3>
+                <span class="exp-title">Application Software Engineer 1</span>
               </div>
-              <ul class="exp-bullets">
-                <li>Architecting core backend capabilities for an enterprise SaaS pricing &amp; decision engine powering <strong>400+ production systems</strong> — spanning Java services, runtime input-resolution pipelines with dependency tracking &amp; audit logs, bulk data transfer, and multi-currency calculations.</li>
-                <li>Slashed manual client onboarding data entry by <strong>90%</strong> with an AI template auto-suggestion product, and accelerated complex rule execution by <strong>75%</strong> via an AI document-to-workflow ingestion pipeline.</li>
-                <li>Integrated <strong>Oracle 23ai Vector Database</strong> for automated sentiment analysis across 100+ weekly collection calls, and led AI-first automation with <strong>10+ reusable AI skills</strong> across 20+ features.</li>
-                <li>Modernized <strong>80+ core platform APIs</strong> with RBAC and approval workflows maintaining 100% backward compatibility.</li>
-              </ul>
+              <p>
+                I work on enterprise banking pricing software that immerses me in financial data governance and platform engineering at scale. Across Java services, database migrations, distributed caching, and frontend interfaces, I take part in the complete product lifecycle — from requirement scoping with business stakeholders to supporting integration and release cycles. To aid developers on my team, I also build developer utilities and applied AI workflows with auditable approvals, keeping domain experts in control.
+              </p>
             </div>
           </article>
 
@@ -352,11 +350,28 @@
             <div>
               <div class="exp-role-row">
                 <h3 class="exp-org">Goldman Sachs</h3>
-                <span class="exp-title">Summer Analyst · Core Engineering Division</span>
+                <span class="exp-title">Summer Analyst, Core Engineering Division</span>
               </div>
-              <ul class="exp-bullets">
-                <li>Designed an extensible, compiler-decoupled <strong>CodeNarc</strong> static program analysis &amp; Workflow Validator plugin for the firm's central Automation Platform, automating <strong>50+ manual checks</strong> and cutting Groovy compilation &amp; BPMN runtime errors by <strong>80%</strong>.</li>
-              </ul>
+              <p>
+                Interning in Core Engineering gave me my first close look at regulatory technology and enterprise workflow automation at banking scale. Tasked with adding static program analysis to an internal process-modeling platform, I designed an extensible plugin architecture without coupling it to the core compiler — owning the full SDLC across architecture, unit testing, documentation, and release readiness alongside senior engineers.
+              </p>
+            </div>
+          </article>
+
+          <article class="exp-item" data-detail="wasmedge" tabindex="0">
+            <div class="exp-meta">
+              <span class="exp-dates">Mar 2023 – May 2023</span>
+              <span class="exp-location">Austin, TX (Remote)</span>
+              <span class="detail-cue" style="margin-top: 0.4rem;">Read full role &rarr;</span>
+            </div>
+            <div>
+              <div class="exp-role-row">
+                <h3 class="exp-org">SecondState.io (WasmEdge, CNCF)</h3>
+                <span class="exp-title">Intern · Document AI &amp; Edge Systems</span>
+              </div>
+              <p>
+                Contributing to WasmEdge's Document AI with a global Cloud Native Computing Foundation team introduced me to systems programming for edge computing. To run document processing inside lightweight WebAssembly sandboxes without heavy dependency overhead, I built the <code>docai-hf-rs</code> Rust OCR and ML inference crate, authored upstream C++ host functions for Tesseract and Leptonica, and added PyTorch support in WASI-NN — enabling text extraction through DiT document image classification.
+              </p>
             </div>
           </article>
 
@@ -369,11 +384,11 @@
             <div>
               <div class="exp-role-row">
                 <h3 class="exp-org">IIT Guwahati (Multimedia Lab, TIH-TIDF)</h3>
-                <span class="exp-title">Research Intern · Advisor: Dr. Arijit Sur</span>
+                <span class="exp-title">Research Intern · PI: Dr. Arijit Sur</span>
               </div>
-              <ul class="exp-bullets">
-                <li>Researched <strong>underwater image restoration for aquatic robotics</strong> — reproducing classical and deep-learning restoration baselines in Python &amp; MATLAB and benchmarking against subsea turbidity datasets including UNIST's HUITC dataset.</li>
-              </ul>
+              <p>
+                As my first experience inside an external research lab, I worked on underwater image restoration for aquatic robotics, where subsea imagery degrades through light scattering and turbidity. Reproducing classical and deep-learning restoration baselines in Python and MATLAB — and reaching out to UNIST authors to benchmark against their HUITC dataset and augmentation scripts — grounded my appreciation for patient, hands-on empirical research.
+              </p>
             </div>
           </article>
         </div>
@@ -390,6 +405,11 @@
             <div class="honor-rank">Top 15 Finalist · Mar 2026</div>
             <h4>Oracle Agentic AI Hackathon</h4>
             <p>AI-assisted rule agent translating unstructured business documents into API-executable pricing workflows.</p>
+          </div>
+          <div class="honor-card">
+            <div class="honor-rank">4th Rank in Cohort · May 2024</div>
+            <h4>B.Tech IT with Distinction (VJTI)</h4>
+            <p>Graduated 4th in Information Technology cohort at VJTI Mumbai with CGPA 9.07/10.</p>
           </div>
           <div class="honor-card">
             <div class="honor-rank">1st Place Nationwide · Jul 2023</div>
@@ -433,7 +453,7 @@
                   <span class="talk-title">AI Accountability in Open-Source Pull Requests</span>
                   <div class="talk-venue">Google Summer of Code (GSoC) Alumni CAMP India 2026 · New Delhi (with Aashima Wadhwa)</div>
                 </div>
-                <span class="talk-link mono" style="color: var(--text-muted);">Speaker</span>
+                <a class="talk-link" href="https://opensource.googleblog.com/2026/09/reconnecting-with-the-heart-of-open-source-highlights-from-our-2026-gsoc-india-tour.html" target="_blank" rel="noopener noreferrer">Google Blog &rarr;</a>
               </div>
 
               <div class="talk-row">
@@ -514,21 +534,35 @@
 
         <div class="about-grid">
           <div class="about-photo-card">
-            <img class="about-photo" src="pics/sab.jpg" alt="Portrait of Sarrah Bastawala" loading="lazy">
+            <img class="about-photo" src="pics/sarrah-profile.jpg" alt="Portrait of Sarrah Bastawala" loading="lazy">
             <div class="about-quick-meta">
-              <span>Mumbai, India</span>
-              <span>VJTI · B.Tech IT (9.07 · Rank 4)</span>
-              <span>OFSS · OREL · JOPRO</span>
+              <div class="about-meta-row">
+                <span class="about-meta-key">Base</span>
+                <span class="about-meta-val">Mumbai, India</span>
+              </div>
+              <div class="about-meta-row">
+                <span class="about-meta-key">Work</span>
+                <span class="about-meta-val">Oracle (OFSS)</span>
+              </div>
+              <div class="about-meta-row">
+                <span class="about-meta-key">Labs</span>
+                <span class="about-meta-val">OREL · JOPRO</span>
+              </div>
             </div>
           </div>
 
           <div class="about-bio">
             <p>
-              I am <strong>Sarrah Bastawala</strong>, an Application Software Engineer at <strong>Oracle Financial Services Software</strong> and a Researcher &amp; GSoC Mentor affiliated with the <strong>Orthogonal Research and Education Laboratory (OREL)</strong> and <strong>JOPRO</strong>. I graduated with Distinction (CGPA 9.07/10, Rank 4) in Information Technology from <strong>Veermata Jijabai Technological Institute (VJTI), Mumbai</strong>, where I also spent four years in the Society of Robotics and Automation (SRA) and completed Amazon ML Summer School.
+              I am <strong>Sarrah Bastawala</strong>, an Application Software Engineer at <strong>Oracle Financial Services Software</strong> and a Researcher &amp; GSoC Mentor affiliated with the <strong>Orthogonal Research and Education Laboratory (OREL)</strong> and <strong>JOPRO</strong>. I graduated in Information Technology from <strong>Veermata Jijabai Technological Institute (VJTI), Mumbai</strong>, where I spent four years in the Society of Robotics and Automation (SRA) and completed Amazon ML Summer School.
             </p>
             <p>
               My work sits at the intersection of <strong>verifiable backend systems</strong> and <strong>multi-agent AI research</strong>. At Oracle, I architect high-throughput enterprise pricing engines and auditable AI workflows; in research, I build execution-grounded LLM agent simulations (<strong>LLAMOSC</strong>) to study open-source sustainability, governance mechanisms, and human-AI coordination — culminating in our first-author poster paper at <strong>SocialAgent@NeurIPS 2026</strong>.
             </p>
+
+            <div class="edu-strip">
+              <span class="edu-strip-main">Veermata Jijabai Technological Institute (VJTI) · B.Tech in Information Technology</span>
+              <span class="edu-strip-sub">CGPA 9.07 / 10 · May 2024</span>
+            </div>
 
             <div class="skills-grid">
               <div class="skill-group">
@@ -607,7 +641,7 @@
 
       <div class="footer-bottom">
         <span>&copy; 2026 Sarrah Bastawala</span>
-        <span>Hosted on GitHub Pages · Warm Academic Edition</span>
+        <span>Hosted on GitHub Pages · Swiss Editorial Edition</span>
       </div>
     </div>
   </footer>
