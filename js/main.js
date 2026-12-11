@@ -92,7 +92,8 @@
     overview: 'Overview',
     research: 'Research',
     'open-source': 'Open Source',
-    experience: 'Experience',
+    'research-experience': 'Research Experience',
+    experience: 'Industry Experience',
     talks: 'Talks & Writing',
     about: 'About'
   };
